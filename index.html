@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#75c8e8">
+  <title>Until We Meet Again — A Birthday Gift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900;1000&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="opening" id="opening" aria-label="Birthday gift opening">
+    <video class="opening-background" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="assets/background.mp4" type="video/mp4">
+    </video>
+    <div class="opening-shade" aria-hidden="true"></div>
+
+    <div class="opening-title" aria-hidden="true">
+      <img src="assets/openingtext.png" alt="OPEN THE GIFT!" draggable="false">
+    </div>
+
+    <button class="gift-button" id="giftButton" type="button" aria-label="Open the birthday gift">
+      <span class="gift-art" aria-hidden="true">
+        <img class="gift-body-art" src="assets/botgift.png" alt="" draggable="false">
+        <img class="gift-top-art" src="assets/topgift.png" alt="" draggable="false">
+      </span>
+    </button>
+  </section>
+
+  <main class="story" id="story">
+    <section class="video-section" id="videoSection">
+      <video id="memoryVideo" playsinline preload="auto">
+        <source src="assets/memories.mp4" type="video/mp4">
+        Browser kamu tidak mendukung pemutaran video.
+      </video>
+      <div class="video-error" id="videoError">
+        <p>YOUR VIDEO IS ALMOST READY</p>
+        <small>Masukkan video hasil edit kamu ke folder <b>assets</b> dan beri nama <b>memories.mp4</b>.</small>
+      </div>
+      <button class="video-replay-button" id="videoReplayButton" type="button" hidden>↻ PLAY AGAIN</button>
+      <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+        <span>SCROLL DOWN TO CONTINUE</span>
+        <b>↓</b>
+      </div>
+    </section>
+
+    <section class="letter-section">
+      <p class="kicker">A LITTLE LETTER FOR YOU</p>
+      <h1>Happy Birthday,<br><em>Wawel!</em></h1>
+      <div class="divider">✳</div>
+      <p class="letter">I still can’t believe that I got to meet you and become this close to you. But what I never expected was that we’d have to be far apart now.
+
+No matter what, I’ll always support everything you do as long as it’s something positive and good for you. Believe me, I love you like you’re my own sister.
+
+Honestly, I’m sad that we have to be apart, but at the same time, I’m really happy because you finally get the chance to grow, experience new things, and become an even better version of yourself.
+
+No matter where you are, always take care of yourself and your health. And please, always stay the Wawel that I’ve known all this time! ❤️</p>
+           <p class="signature">With love,<br><em>Samudra!</em></p>
+    </section>
+
+    <section class="gallery-section" aria-label="Moments worth keeping forever">
+      <div class="gallery-heading reveal">
+        <h2>Moments worth<br><em>keeping forever.</em></h2>
+        <p>A few frames from the memories we've made.</p>
+      </div>
+      <div class="memory-gallery">
+        <figure class="memory-card reveal">
+          <div class="photo-frame"><img src="assets/photo-1.jpg" alt="Memory photo 1"><span class="photo-placeholder">YOUR PHOTO HERE</span></div>
+          <figcaption><small>01</small> <em>the little things</em></figcaption>
+        </figure>
+        <figure class="memory-card reveal">
+          <div class="photo-frame"><img src="assets/photo-2.jpg" alt="Memory photo 2"><span class="photo-placeholder">YOUR PHOTO HERE</span></div>
+          <figcaption><small>02</small> <em>the moments</em></figcaption>
+        </figure>
+        <figure class="memory-card reveal">
+          <div class="photo-frame"><img src="assets/photo-3.jpg" alt="Memory photo 3"><span class="photo-placeholder">YOUR PHOTO HERE</span></div>
+          <figcaption><small>03</small> <em>memories in between</em></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="closing-section">
+            <p class="closing-final">Take care, and don’t forget us. 🤍</p>
+      <button class="replay-button" id="replayButton">REPLAY YOUR SURPRISE ↗</button>
+      <div class="sparks-wrap">
+        <button class="sparks-button" id="sparksButton" type="button">SPARKS!</button>
+        <p class="sparks-caption">Sparks to us!</p>
+        <p class="sparks-notice" id="sparksNotice" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+  </main>
+  <audio id="backgroundMusic" preload="auto" loop>
+    <source src="assets/closing.mp3" type="audio/mpeg">
+  </audio>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
